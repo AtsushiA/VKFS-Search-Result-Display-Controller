@@ -2,7 +2,7 @@
 /**
  * Plugin Name: VKFS Search Result Display Controller
  * Description: Provides a block that conditionally displays inner content based on VK Filter Search URL query parameters.
- * Version: 0.1.0
+ * Version: 0.1.1
  * Author: NExT-Season
  */
 
